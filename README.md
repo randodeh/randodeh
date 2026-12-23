@@ -20,7 +20,10 @@ Second-year Data Science & AI student in London who loves exploring all things t
 
 #### Tools I use
 
-Python, SQL, pandas, PostgreSQL, JavaScript, TypeScript, Next.js, FastAPI
+- **Languages:** Python, SQL, JavaScript, TypeScript, HTML/CSS
+- **Data and machine learning:** pandas, NumPy, SciPy, scikit-learn, Matplotlib, Jupyter, OpenCV, PostgreSQL, ClickHouse
+- **Apps and AI:** Next.js, Node.js, FastAPI, Flask, ElevenLabs, Modal, Vercel, Google Cloud Run, Firebase
+- **Design:** Figma
 
 #### Things I love
 
