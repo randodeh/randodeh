@@ -1,6 +1,6 @@
 ### Hey, I'm Rand
 
-Second-year Data Science & AI student in London who loves exploring all things tech. I've done eight hackathons and won four. I'm looking for a **summer 2027 data science or AI internship**.
+Second-year Data Science & AI student in London who loves exploring all things tech. I've done eight hackathons and won four.
 
 #### Hackathon wins
 
