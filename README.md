@@ -1,6 +1,6 @@
 ### Hey, I'm Rand
 
-Second-year Data Science & AI student in London who loves exploring all things tech. I've done eight hackathons and won four.
+Second-year Data Science & AI student in London who loves exploring all things tech. I've won at OxHack26 (University of Oxford), HackSheffield26 (University of Sheffield), CCI Human in the Loop (University of the Arts London) and Moth Hack 2026 (quantum computing).
 
 #### Hackathon wins
 
