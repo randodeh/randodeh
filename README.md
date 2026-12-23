@@ -24,6 +24,6 @@ Python, SQL, pandas, PostgreSQL, JavaScript, TypeScript, Next.js, FastAPI
 
 #### Things I love
 
-Running, cycling, tea, cats, foxes, cinnamon buns and 90% dark chocolate
+Hackathons and competitions (I'm very competitive), running, cycling, travelling, podcasts, tea, cats, foxes, cinnamon buns and 90% dark chocolate
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/rand-odeh/)
