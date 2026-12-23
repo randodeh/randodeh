@@ -11,12 +11,12 @@ Second-year Data Science & AI student in London who loves exploring all things t
 
 #### More projects
 
-- **[Project R](https://github.com/randodeh/project-r-overview)**: can features of human thinking help a computer find more original ideas? So far it finds 38% more correct solutions than the best standard method on puzzles it hadn't seen.
-- **[Stitch](https://github.com/randodeh/imperial-ai-hackathon)**: predicts how a wound will heal from the first hours of lab footage, built in 24 hours. I ran the testing: on wounds it had never seen, 92% of results landed inside its predicted range.
-- **[The Moment Machine](https://github.com/randodeh/kickoff)**: a live football app I built solo at Craven Cottage. It flags tired players and injury risk, and runs 20,000 simulations for each possible substitution.
-- **[Caddy](https://github.com/randodeh/agveraserobotics)**: a simulated robot that repairs data centres with no staff on site. I built the camera vision that reads the server lights and stops the arm when something is in the way.
-- **[osu!insights](https://github.com/randodeh/osu-insights)**: a web app where players compare their stats with the top 10,000 and get tips to improve. I built the data pipeline, database and website.
-- **[H&M analysis](https://github.com/randodeh/hm-assortment-analysis)**: who is fast fashion really built for? I analysed 105,542 products to find out.
+- **[Project R](https://github.com/randodeh/project-r-overview)**: can features of human thinking help a computer find more original ideas?
+- **[Stitch](https://github.com/randodeh/imperial-ai-hackathon)**: predicts how a wound will heal from early lab footage
+- **[The Moment Machine](https://github.com/randodeh/kickoff)**: a live football app that flags player injury risk
+- **[Caddy](https://github.com/randodeh/agveraserobotics)**: a simulated robot that repairs data centres
+- **[osu!insights](https://github.com/randodeh/osu-insights)**: a web app where osu! players compare their stats and get tips
+- **[H&M analysis](https://github.com/randodeh/hm-assortment-analysis)**: who is fast fashion really built for?
 
 #### Tools I use
 
