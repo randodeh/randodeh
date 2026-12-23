@@ -1,36 +1,27 @@
 ### Hey, I'm Rand
 
-Second-year Data Science & AI student. I love expanding my skill set, and I recently won OxHack26, the University of Oxford hackathon, and a challenge at Moth Hack 2026, a quantum computing hackathon. I've also built projects at AgentVerse (UCL hackathon) and the Imperial AI Hackathon.
+Second-year Data Science & AI student in London who loves exploring all things tech. I've done eight hackathons and won four. I'm looking for a **summer 2027 data science or AI internship**.
 
-### What I work on
+#### Hackathon wins
 
-- **Full-stack web development**, including the Google stack (Search Console, GA4, Cloud Run, Firebase Storage)
-- **Human-centred UX design**, including designing in Figma
-- **Data science**
-- **AI agents**, building agents that reason step by step and know when to ask a human
-- **Voice AI**, including voice cloning, text-to-speech and speech-to-text with ElevenLabs
-- **Quantum computing**, new to it since Moth Hack 2026
-- **Hardware & robotics**, from Arduino to a simulated data-centre robot
+- **[Off the Grid](https://github.com/ephemerallyCaden/hacksheffield-26)** (HackSheffield26): an AR game that gets you exploring. I owned the data. [Video](https://www.youtube.com/watch?v=ghZfkayFYAY)
+- **[Catch checker](https://github.com/randodeh/catch-checker-overview)** (CCI Human in the Loop): can a smart cricket ball tell if it bounced before a catch? I labelled the data and tested our checker.
+- **[Roulette](https://github.com/ephemerallyCaden/oxhack-elevenlabs-hackathon)** (OxHack26, University of Oxford): your future selves debate a life decision in your own voice. I built the voice system. [Try it](https://court-of-future-selves.vercel.app)
+- **[The Quantum Diary](https://github.com/randodeh/quantum-diary)** (Moth Hack 2026): a diary that turns each entry into a song. Built solo. [Try it](https://quantum-diary.onrender.com)
 
+#### Also worth a look
 
-#### Featured projects
+- **[Project R](https://github.com/randodeh/project-r-overview)**: can features of human thinking help a computer find more original ideas?
+- **[Stitch](https://github.com/randodeh/imperial-ai-hackathon)**: predicts how a wound will heal from early lab footage
+- **[The Moment Machine](https://github.com/randodeh/kickoff)**: a live football app that flags player injury risk
+- **[H&M analysis](https://github.com/randodeh/hm-assortment-analysis)**: who is fast fashion really built for?
 
-[Roulette](https://github.com/ephemerallyCaden/oxhack-elevenlabs-hackathon), an AI courtroom where your best and worst future selves debate a life decision in your own cloned voice, and a judge gives a verdict. Winner of OxHack26 at the University of Oxford. I built the voice system in a team of 4, using ElevenLabs and Next.js on Vercel ([Devpost](https://devpost.com/software/roulette-b0gz3c))
+#### Tools I use
 
-[The Quantum Diary](https://github.com/randodeh/quantum-diary), a diary that listens to how you type, not just what you write, turning each entry into its own song and brain map with quantum engines. Won the "Make it audible" challenge at Moth Hack 2026 ([try it](https://quantum-diary.onrender.com))
+Python, SQL, pandas, PostgreSQL, JavaScript, TypeScript, Next.js, FastAPI
 
-[Caddy](https://github.com/randodeh/agveraserobotics), an autonomous service robot for unmanned data centres that works out what's really broken, swaps failed drives safely, and knows when not to touch anything. Built at AgentVerse (UCL hackathon)
+#### Outside of code
 
-[Stitch](https://github.com/randodeh/imperial-ai-hackathon), watches the first hours of a wound-healing lab time-lapse and forecasts how the wound will close, with an agent that runs the experiment check by check and asks a person before stopping anything. Built in 24 hours at the Imperial AI Hackathon 2026 (AI for Science track) in a team of 3
+Training for a full Ironman (140.6 miles), powered by tea, cinnamon buns and 90% dark chocolate. Big fan of cats and foxes.
 
-[H&M Product Assortment Analysis](https://github.com/randodeh/hm-assortment-analysis), what H&M's product catalogue reveals about who fast fashion is really built for
-
-[osu!insights](https://github.com/randodeh/osu-insights), a web app where osu! players search their username to see their stats, compare against their rank tier, and get personalised improvement tips
-
-#### Find me
-
-[LinkedIn](https://www.linkedin.com/in/rand-odeh/)
-
-#### Things I love
-
-Cats, foxes, cinnamon buns, cycling, tea, coding, 90% dark chocolate, running
+[Connect with me on LinkedIn](https://www.linkedin.com/in/rand-odeh/)
